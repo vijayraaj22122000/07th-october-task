@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management Dashboard</title>
+    <link rel="stylesheet" href="hr.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="logo">
+            <h3 class="top-heading">Employee Dashboard</h3>
+        </div>
+        <div class="menu">
+            <img src="data:image/png;base64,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" height="30px" width="40px">
+            <a href="#">Features</a>
+            <a href="#">Why Us?</a>
+            <a href="#">Our Price</a>
+            <a href="#">Blog</a>
+            <img src="https://static.vecteezy.com/system/resources/previews/020/120/837/non_2x/search-icon-simple-style-web-searching-background-symbol-search-brand-logo-design-element-search-t-shirt-printing-for-sticker-free-vector.jpg" height="40px" width="60px">
+        </div>
+    </nav>
+<br>
+<br><br>
+    <div class="heading">
+        <div class="main-heading">
+            <h1 class="design-heading">Employee Management System</h1>
+            <p id="para">Smart and easy management of the employee is now possible, ignoring the manual activity and moving towards automation task is possible with CuteHR Employee management system.</p>
+            <img src="https://img.freepik.com/free-vector/user-panel-template-infographic-dashboard_23-2148378206.jpg?semt=ais_hybrid&w=740&q=80" height="25px" width="45px">
+            <br><br>
+            <button class="heading-btn">Get Started-Its Free</button>
+        </div>
+    </div>
+
+    <div class="benefits">
+        <div class="benefit-content">
+            <h1 class="design-heading">Employee Management System Benefits</h1>
+        </div>
+
+        <div class="employee-box">
+            <div class="box-content">
+                <img src="./images/employee-onboarding.jpg" height="25px" width="30px">
+                <h3>Employee Onboarding</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore ratione odit, minus ut placeat amet voluptate reprehenderit accusantium nemo eaque saepe voluptates molestiae nam repellat eum. Maxime qui eaque dolores.</p>
+            </div>
+
+            <div class="box-content">
+                <img src="./images/employee-onboarding.jpg" height="25px" width="30px">
+                <h3>Employee Management</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore ratione odit, minus ut placeat amet voluptate reprehenderit accusantium nemo eaque saepe voluptates molestiae nam repellat eum. Maxime qui eaque dolores.</p>
+            </div>
+
+            <div class="box-content">
+                <img src="./images/employee-onboarding.jpg" height="25px" width="30px">
+                <h3>Employee Monitoring</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore ratione odit, minus ut placeat amet voluptate reprehenderit accusantium nemo eaque saepe voluptates molestiae nam repellat eum. Maxime qui eaque dolores.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="employee-galaxy">
+        <div class="gal-content">
+            <h1 class="design-heading">Gallary</h1>
+        </div>
+            <div class="gallary-img">
+            <br>
+            <center>
+            <img src="./images/employee1.jpeg" height="250px">
+            <img src="./images/employee2.jpeg" height="250px">
+            <img src="./images/employee2.webp" height="250px">
+            </center>
+            </div>
+        <
+    </div>
+</body>
+</html>
